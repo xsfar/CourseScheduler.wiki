@@ -1,9 +1,26 @@
-Welcome to the Schedule-Creator wiki!
+## Links
+We're using the [Gluon Scenebuilder program](https://gluonhq.com/products/scene-builder/) to design the UI (fxml files).
 
 Here's the [Google Doc for the SRD (Software Requirements Document)](https://docs.google.com/document/d/1pl3nU8S6r2SZKk3PKd1Rgn2KnUBcRXLvNyOif2U1RzQ/edit?usp=sharing).
 
 Here's our (not finished) [wireframe](https://www.lucidchart.com/invitations/accept/074b350b-48fb-42b6-940e-7f14244219cc).
 
-This looks like it'll make calendar integration a lot easier. [CalendarFX framework](https://github.com/dlsc-software-consulting-gmbh/CalendarFX).
+~This looks like it'll make calendar integration a lot easier. [CalendarFX framework](https://github.com/dlsc-software-consulting-gmbh/CalendarFX).~ We're rolling our own calendar.
 
 [Use Case Diagram setup](https://www.lucidchart.com/invitations/accept/4f9e38ce-e98a-49d9-882e-9eb5b17c664b)
+
+## Project Todo List:
+- Use Case Diagram
+- Wireframe
+- SRD
+
+## Software Todo List:
+- allow user to add multiple sections to the schedule
+- integrate an external API for the project requirements
+- add Adapter and update calls to Translator in CoursesController to call the Adapter instead
+- update Translator to create course/section/semester objects
+- update Registration view (also consider changing the initial view to show the scheduling window)
+- make up and down arrow keys scroll the course results while typing in the search bar
+- improve aesthetics of select_course.fxml
+- improve user experience (intuitiveness) of select_course.fxml
+- check Spring 2020 semester and make sure we have the full courselist (no Spanish courses?)
