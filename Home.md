@@ -13,6 +13,7 @@ Here's our (not finished) [wireframe](https://www.lucidchart.com/invitations/acc
 - Use Case Diagram
 - Wireframe
 - SRD
+- Read rubric or whatever Quigley's notes are on the project to make sure this list is complete
 
 ## Software Todo List:
 - allow user to add multiple sections to the schedule
