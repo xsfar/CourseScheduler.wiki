@@ -10,18 +10,19 @@ Here's our (not finished) [wireframe](https://www.lucidchart.com/invitations/acc
 [Use Case Diagram setup](https://www.lucidchart.com/invitations/accept/4f9e38ce-e98a-49d9-882e-9eb5b17c664b)
 
 ## Project Todo List:
+- UML (we can make this at the end with the [easyUML](http://plugins.netbeans.org/plugin/55435/easyuml) NetBeans plugin)
 - Use Case Diagram
 - Wireframe
 - SRD
 - Read rubric or whatever Quigley's notes are on the project to make sure this list is complete
 
 ## Software Todo List:
-- allow user to add multiple sections to the schedule
+- ~allow user to add multiple sections to the schedule~
 - integrate an external API for the project requirements
 - add Adapter and update calls to Translator in CoursesController to call the Adapter instead
 - update Translator to create course/section/semester objects
 - update Registration view (also consider changing the initial view to show the scheduling window)
-- make up and down arrow keys scroll the course results while typing in the search bar
+- ~make up and down arrow keys scroll the course results while typing in the search bar~ too hard
 - improve aesthetics of select_course.fxml
 - improve user experience (intuitiveness) of select_course.fxml
-- check Spring 2020 semester and make sure we have the full courselist (no Spanish courses?)
+- ~check Spring 2020 semester and make sure we have the full courselist (no Spanish courses?)~
