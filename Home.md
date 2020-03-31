@@ -26,3 +26,4 @@ Here's our (not finished) [wireframe](https://www.lucidchart.com/invitations/acc
 - improve aesthetics of select_course.fxml
 - improve user experience (intuitiveness) of select_course.fxml
 - ~check Spring 2020 semester and make sure we have the full courselist (no Spanish courses?)~
+- Divide CoursesController Class into separate Controller and View Classes
