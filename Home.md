@@ -18,7 +18,7 @@ Here's our (not finished) [wireframe](https://www.lucidchart.com/invitations/acc
 
 ## Software Todo List:
 - ~allow user to add multiple sections to the schedule~
-- integrate an external API for the project requirements
+- ~integrate an external API for the project requirements~ (90% done)
 - add Adapter and update calls to Translator in CoursesController to call the Adapter instead
 - update Translator to create course/section/semester objects
 - update Registration view (also consider changing the initial view to show the scheduling window)
