@@ -27,3 +27,4 @@ Here's the [Google Doc for the SRD (Software Requirements Document)](https://doc
 - improve user experience (intuitiveness) of select_course.fxml
 - ~check Spring 2020 semester and make sure we have the full courselist (no Spanish courses?)~
 - Divide CoursesController Class into separate Controller and View Classes
+- Fix issue where courses with different meeting times on different days will only display one of the meeting times (e.g. CSC 130 and ENS 382)
