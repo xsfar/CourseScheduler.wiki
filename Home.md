@@ -19,7 +19,7 @@ Here's the [Google Doc for the SRD (Software Requirements Document)](https://doc
 ## Software Todo List:
 - ~allow user to add multiple sections to the schedule~
 - ~integrate an external API for the project requirements~ (90% done)
-- add Adapter and update calls to Translator in CoursesController to call the Adapter instead
+- ~add Adapter and update calls to Translator in CoursesController to call the Adapter instead~
 - update Translator to create course/section/semester objects
 - update Registration view (also consider changing the initial view to show the scheduling window)
 - ~make up and down arrow keys scroll the course results while typing in the search bar~ too hard
