@@ -17,6 +17,12 @@ Here's the [Google Doc for the SRD (Software Requirements Document)](https://doc
 - Read rubric or whatever Quigley's notes are on the project to make sure this list is complete
 
 ## Software Todo List:
+- Divide CoursesController Class into separate Controller and View Classes
+- Most likely too difficult ~Fix issue where courses with different meeting times on different days will only display one of the meeting times (e.g. CSC 130 and ENS 382)~
+- finish with the style guide (comment all methods, check for correct parameter _names, double check access modifiers)
+- check for unused methods
+## Done
+- ~Add back arrow/button in schedule generator view~
 - ~allow user to add multiple sections to the schedule~
 - ~integrate an external API for the project requirements~ (90% done)
 - ~add Adapter and update calls to Translator in CoursesController to call the Adapter instead~
@@ -26,6 +32,3 @@ Here's the [Google Doc for the SRD (Software Requirements Document)](https://doc
 - ~improve aesthetics of select_course.fxml~
 - ~improve user experience (intuitiveness) of select_course.fxml~
 - ~check Spring 2020 semester and make sure we have the full courselist (no Spanish courses?)~
-- Divide CoursesController Class into separate Controller and View Classes
-- ~Add back arrow/button in schedule generator view~
-- Most likely too difficult ~Fix issue where courses with different meeting times on different days will only display one of the meeting times (e.g. CSC 130 and ENS 382)~
