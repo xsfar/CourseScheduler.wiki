@@ -15,6 +15,7 @@ Here's the [Google Doc for the SRD (Software Requirements Document)](https://doc
 - Wireframe: Add Show CRN Popup, then export the wireframe to PNG and add it to repository
 - SRD
 - Read rubric or whatever Quigley's notes are on the project to make sure this list is complete
+- add SRD, etc. to repository
 
 ## Software Todo List:
 - Divide CoursesController Class into separate Controller and View Classes
