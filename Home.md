@@ -16,6 +16,7 @@ Here's the [Google Doc for the SRD (Software Requirements Document)](https://doc
 - SRD
 - Read rubric or whatever Quigley's notes are on the project to make sure this list is complete
 - add SRD, etc. to repository
+- Architecture diagram
 
 ## Software Todo List:
 - Divide CoursesController Class into separate Controller and View Classes
@@ -25,7 +26,7 @@ Here's the [Google Doc for the SRD (Software Requirements Document)](https://doc
 ## Done
 - ~Add back arrow/button in schedule generator view~
 - ~allow user to add multiple sections to the schedule~
-- ~integrate an external API for the project requirements~ (90% done)
+- ~integrate an external API for the project requirements~ 
 - ~add Adapter and update calls to Translator in CoursesController to call the Adapter instead~
 - ~update Translator to create course/section/semester objects~
 - ~update Registration view (also consider changing the initial view to show the scheduling window)~
