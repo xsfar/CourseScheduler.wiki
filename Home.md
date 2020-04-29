@@ -7,16 +7,14 @@ Here's the [Google Doc for the SRD (Software Requirements Document)](https://doc
 
 ~This looks like it'll make calendar integration a lot easier. [CalendarFX framework](https://github.com/dlsc-software-consulting-gmbh/CalendarFX).~ We're rolling our own calendar.
 
-[Use Case Diagram setup](https://www.lucidchart.com/invitations/accept/4f9e38ce-e98a-49d9-882e-9eb5b17c664b)
-
 [Architecture Diagram](https://www.lucidchart.com/invitations/accept/36838c50-c42e-414a-90e6-da964b0e75be)
 
 [Fully free Alternative to LucidCharts if needed](https://www.diagrams.net/)
 
 ## Project Todo List:
 - UML (we can make this at the end with the [easyUML](http://plugins.netbeans.org/plugin/55435/easyuml) NetBeans plugin)
-- Use Case Diagram
-- Wireframe: Add Show CRN Popup, then export the wireframe to PNG and add it to repository
+- Use Case Diagram's
+- ~Wireframe~ (Finished and added to project files)
 - SRD
 - Read rubric or whatever Quigley's notes are on the project to make sure this list is complete
 - add SRD, etc. to repository
