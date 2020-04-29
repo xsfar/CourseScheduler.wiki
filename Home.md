@@ -9,6 +9,10 @@ Here's the [Google Doc for the SRD (Software Requirements Document)](https://doc
 
 [Use Case Diagram setup](https://www.lucidchart.com/invitations/accept/4f9e38ce-e98a-49d9-882e-9eb5b17c664b)
 
+[Architecture Diagram](https://www.lucidchart.com/invitations/accept/36838c50-c42e-414a-90e6-da964b0e75be)
+
+[Fully free Alternative to LucidCharts if needed](https://www.diagrams.net/)
+
 ## Project Todo List:
 - UML (we can make this at the end with the [easyUML](http://plugins.netbeans.org/plugin/55435/easyuml) NetBeans plugin)
 - Use Case Diagram
