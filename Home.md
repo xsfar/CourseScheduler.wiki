@@ -10,7 +10,7 @@ Here's the [Google Doc for the SRD (Software Requirements Document)](https://doc
 [Architecture Diagram](https://www.lucidchart.com/invitations/accept/36838c50-c42e-414a-90e6-da964b0e75be)
 
 [Use Case Diagram](https://www.lucidchart.com/invitations/accept/4f9e38ce-e98a-49d9-882e-9eb5b17c664b) and
-[Use Case Diagram scenarios](https://docs.google.com/document/d/1xtxbO4KQzizczFGh24KzzU8nmA7U9t0bmvxGRTTG73c/edit)
+[Use Case Diagram scenarios](https://docs.google.com/document/d/1xtxbO4KQzizczFGh24KzzU8nmA7U9t0bmvxGRTTG73c/edit?usp=sharing)
 
 [Fully free Alternative to LucidCharts if needed](https://www.diagrams.net/)
 
