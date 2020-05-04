@@ -1,7 +1,7 @@
 ## Links
 We're using the [Gluon Scenebuilder program](https://gluonhq.com/products/scene-builder/) to design the UI (fxml files).
 
-Here's the [Google Doc for the SRD (Software Requirements Document)](https://docs.google.com/document/d/1pl3nU8S6r2SZKk3PKd1Rgn2KnUBcRXLvNyOif2U1RzQ/edit?usp=sharing).
+Here's the [Google Doc for the SRD (Software Requirements Document)](https://docs.google.com/document/d/1kNF3KVUm_aFDZTbKIHXl_NjrP1NthFvVw3cStqHNzzM/edit?usp=sharing).
 
 [wireframe](https://www.lucidchart.com/invitations/accept/074b350b-48fb-42b6-940e-7f14244219cc)(finished)
 
@@ -15,20 +15,19 @@ Here's the [Google Doc for the SRD (Software Requirements Document)](https://doc
 [Fully free Alternative to LucidCharts if needed](https://www.diagrams.net/)
 
 ## Project Todo List:
-- UML (we can make this at the end with the [easyUML](http://plugins.netbeans.org/plugin/55435/easyuml) NetBeans plugin)
-- Use Case Diagram's
-- ~Wireframe~ (Finished and added to project files)
+- ~UML (we can make this at the end with the [easyUML](http://plugins.netbeans.org/plugin/55435/easyuml) NetBeans plugin)~
+- Use Case Diagrams
+- ~Wireframe~ 
 - SRD
-- Read rubric or whatever Quigley's notes are on the project to make sure this list is complete
-- add SRD, etc. to repository
-- Architecture diagram
+- ~Architecture diagram~
 
 ## Software Todo List:
 - Divide CoursesController Class into separate Controller and View Classes
 - Most likely too difficult ~Fix issue where courses with different meeting times on different days will only display one of the meeting times (e.g. CSC 130 and ENS 382)~
-- finish with the style guide (comment all methods, check for correct parameter _names, double check access modifiers)
+- ~finish with the style guide (comment all methods, check for correct parameter _names, double check access modifiers)~
 - check for unused methods
 ## Done
+
 - ~Add back arrow/button in schedule generator view~
 - ~allow user to add multiple sections to the schedule~
 - ~integrate an external API for the project requirements~ 
