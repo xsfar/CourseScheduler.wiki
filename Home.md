@@ -16,9 +16,9 @@ Here's the [Google Doc for the SRD (Software Requirements Document)](https://doc
 
 ## Project Todo List:
 - ~UML (we can make this at the end with the [easyUML](http://plugins.netbeans.org/plugin/55435/easyuml) NetBeans plugin)~
-- Use Case Diagrams
+- ~Use Case Diagrams~
 - ~Wireframe~ 
-- SRD
+- ~SRD~
 - ~Architecture diagram~
 
 ## Software Todo List:
